@@ -28,3 +28,6 @@ const roundTrip = readFileSync(outPath, "utf8");
 if (roundTrip !== ENTRY) {
   throw new Error("round-trip check failed: entry.txt differs from entry");
 }
+
+// Report what was written, so a local run shows its result.
+console.log(`wrote ${ENTRY.length} characters to ${outPath}`);
